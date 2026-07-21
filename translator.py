@@ -8,8 +8,8 @@ import streamlit as st
 load_dotenv()
 
 # Get Gemini API key
-#API_KEY = os.getenv("GEMINI_API_KEY") -- If you use .env
-API_KEY = st.secrets["GEMINI_API_KEY"]
+API_KEY = os.getenv("GEMINI_API_KEY") # If you use .env
+#API_KEY = st.secrets["GEMINI_API_KEY"]
 
 # Initialize Gemini client
 if API_KEY:

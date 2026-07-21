@@ -235,13 +235,18 @@ The application can be deployed using:
 * Streamlit Community Cloud
 * Heroku
 
-For deployment:
+For deployment with Streamlit Community Cloud:
 
 * Add all project files to a GitHub repository.
 * Ensure `requirements.txt` is included.
 * Store the Gemini API key securely using environment variables or Streamlit Secrets.
 * Deploy the application following the hosting platform's instructions.
+* share.streamlit.io - create userid with github.com
+* Create app and select repo "https://github.com/tgreddy1/CapstoneProjectILTPGPge_B10_GT"
+* From app.py, comment out the code `API_KEY = os.getenv("GEMINI_API_KEY")` & uncomment the code `API_KEY = st.secrets["GEMINI_API_KEY"]`
+* select app.py and deploy
 
+* currently this code is designed for local machine.
 ---
 
 ## Future Enhancements
